@@ -1,0 +1,459 @@
+{
+  "heading": "select a topic",
+  "topics": [
+    {
+      "heading": "How To Use Adjectives vs Adverbs",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": " Choose the correct word to complete the sentence:<br> The audience listened ___ as the poet read her verses aloud.",
+    "options": [
+      { "text": "careful" },
+      { "text": "carefully" },
+      { "text": "care" },
+      { "text": "caring" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": " Determine whether the underlined word is used as an adjective or an adverb in the sentence:<br> The soup smells <b style='color:blue'><u><i>wonderful</i></u></b> after simmering all day.",
+    "options": [
+      { "text": "Adjective" },
+      { "text": "Adverb" },
+      { "text": "Both" },
+      { "text": "None" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": " Which of the following sentences uses an adverb incorrectly instead of an adjective?",
+    "options": [
+      { "text": "The flowers look <b style='color:blue'><u>beautiful</u></b> in the sunlight." },
+      { "text": "He felt <b style='color:blue'><u>happily</u></b> after hearing the news." },
+      { "text": "The cake <b style='color:blue'><u>tastes</u></b> sweet and moist." },
+      { "text": "She became <b style='color:blue'><u>angry</u></b> when interrupted." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": " Select the correct word to complete the sentence:<br> The pilot remained ___ even during the emergency landing.",
+    "options": [
+      { "text": "calmed" },
+      { "text": "calmly" },
+      { "text": "calming" },
+      { "text": "calm" }
+    ],
+    "answer": 3
+  }
+]
+
+
+    },
+    {
+      "heading": "Degree of Comparison - Adjectives",
+      "questions": [
+  {
+    "questionNo": 5,
+    "question": " Select the correct adjective form to complete the sentence:<br> This route is ______ and more scenic than the one we took yesterday.",
+    "options": [
+      { "text": "safer" },
+      { "text": "more safe" },
+      { "text": "most safe" },
+      { "text": "safest" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": " Choose the correct adjective to complete the sentence:<br> Among all the novels she has written, this is her ______ work yet.",
+    "options": [
+      { "text": "more engaging" },
+      { "text": "most engaging" },
+      { "text": "engagingest" },
+      { "text": "very engaging" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": " Which of the following sentences contains an uncomparable adjective?",
+    "options": [
+      { "text": "That river is <b style='color:blue'><u>wider</u></b> than the stream nearby." },
+      { "text": "The results are <b style='color:blue'><u>clearer</u></b> now than before." },
+      { "text": "This solution is <b style='color:blue'><u>more perfect</u></b> than the last one." },
+      { "text": "The test seems <b style='color:blue'><u>easier</u></b> than we expected." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": " Which of the following adjectives can correctly form its comparative with either “-er” or “more”?",
+    "options": [
+      { "text": "Pleasant" },
+      { "text": "Intelligent" },
+      { "text": "Careful" },
+      { "text": "Simple" }
+    ],
+    "answer": 0
+  }
+]
+
+
+   
+    },
+    {
+      "heading": "Order of Adjectives",
+      "questions": [
+  {
+    "questionNo": 9,
+    "question": " Which of the following sentences uses the correct order of adjectives?",
+    "options": [
+      { "text": "She bought a red beautiful new Italian handbag." },
+      { "text": "She bought a beautiful new red Italian handbag." },
+      { "text": "She bought a new Italian red beautiful handbag." },
+      { "text": "She bought an Italian new beautiful red handbag." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": " Choose the correctly ordered phrase to complete the sentence:<br> “They displayed ___ vase on the mantelpiece.”",
+    "options": [
+      { "text": "an ancient beautiful Chinese porcelain tall" },
+      { "text": "a tall beautiful ancient Chinese porcelain" },
+      { "text": "a beautiful tall ancient Chinese porcelain" },
+      { "text": "a beautiful ancient tall Chinese porcelain" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": " Identify the phrase that correctly follows the order of adjectives for the noun “painting”: Adjectives: modern, huge, French",
+    "options": [
+      { "text": "a French huge modern painting" },
+      { "text": "a modern French huge painting" },
+      { "text": "a huge modern French painting" },
+      { "text": "a huge French modern painting" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": " Which of the following descriptions is correctly ordered?",
+    "options": [
+      { "text": "a small round red wooden table" },
+      { "text": "a wooden red small round table" },
+      { "text": "a red small wooden round table" },
+      { "text": "a round small red wooden table" }
+    ],
+    "answer": 0
+  }
+]
+
+
+   
+    },
+    {
+      "heading": " Comparative and Superlative Adverbs",
+      "questions": [
+  {
+    "questionNo": 13,
+    "question": " Choose the correct superlative adverb to complete the sentence:<br> Among all the students in the class, Maya finished the exam ______.",
+    "options": [
+      { "text": "most quickly" },
+      { "text": "more quickly" },
+      { "text": "quickliest" },
+      { "text": "most quick" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": " Which sentence uses the comparative adverb incorrectly?",
+    "options": [
+      { "text": "The team practiced <b style='color:blue'><u>more diligently</u></b> before the championship game." },
+      { "text": "She explained the concept <b style='color:blue'><u>more clearer</u></b> than the textbook did." },
+      { "text": "He arrived <b style='color:blue'><u>more punctually</u></b> than he did last week." },
+      { "text": "The dog obeyed <b style='color:blue'><u>more obediently</u></b> after the training sessions." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": " Fill in the blank with the correct superlative adverb:<br> Of all the participants in the debate tournament, Marcus argued ______ and received the judges' highest praise.",
+    "options": [
+      { "text": "most convincing" },
+      { "text": "more convincingly" },
+      { "text": "convincingliest" },
+      { "text": "most convincingly" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": " Which sentence correctly uses an intensifier with a comparative adverb?",
+    "options": [
+      { "text": "The athlete ran significantly faster in the finals than in the preliminaries." },
+      { "text": "She dances most gracefully of all the performers." },
+      { "text": "He responded very more carefully to the difficult questions." },
+      { "text": "They worked best efficiently under pressure." }
+    ],
+    "answer": 0
+  }
+]
+
+    },
+    {
+      "heading": "Subject Verb Agreement Part 1",
+      "questions": [
+  {
+    "questionNo": 17,
+    "question": " Fill in the blank with the correct verb:<br> The determination and effort of the young athletes ______ evident throughout the tournament.",
+    "options": [
+      { "text": "was" },
+      { "text": "is" },
+      { "text": "were" },
+      { "text": "been" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": " Choose the correct sentence:",
+    "options": [
+      { "text": "The pile of exam papers have been placed on the desk." },
+      { "text": "The group of singers perform beautifully each night." },
+      { "text": "The collection of old maps was stored in the cabinet." },
+      { "text": "The set of antique knives need polishing." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": " Fill in the blanks with the correct verb forms:<br> Some of the data ______ flawed, but some of the recommendations ______ still applicable.",
+    "options": [
+      { "text": "is, is" },
+      { "text": "are, are" },
+      { "text": "were, was" },
+      { "text": "is, are" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 20,
+    "question": " Fill in the blank with the correct verb:<br> Few of the participants ______ interested in extending the workshop beyond the scheduled time.",
+    "options": [
+      { "text": "are" },
+      { "text": "has been" },
+      { "text": "is" },
+      { "text": "was" }
+    ],
+    "answer": 0
+  }
+]
+
+
+    },
+    {
+      "heading": "Subject Verb Agreement Part 2",
+      "questions": [
+  {
+    "questionNo": 21,
+    "question": " Which of the following sentences is incorrect?",
+    "options": [
+      { "text": "The cost of repairs was higher than expected." },
+      { "text": "A pair of shoes were left in the hallway." },
+      { "text": "The team is meeting in the conference room." },
+      { "text": "Physics is a fascinating subject to study." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": " Fill in the blanks:<br> The committee ___ divided in their opinions, and several members ___ planning to resign.",
+    "options": [
+      { "text": "is; is" },
+      { "text": "are; is" },
+      { "text": "is; are" },
+      { "text": "are; are" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 23,
+    "question": " Fill in the blank:<br> Neither the manager nor the employees ___ aware of the changes in policy.",
+    "options": [
+      { "text": "was" },
+      { "text": "is" },
+      { "text": "are" },
+      { "text": "has been" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": " Which of the following sentences is correct?",
+    "options": [
+      { "text": "Water is precious." },
+      { "text": "The players on the field runs quickly." },
+      { "text": "The books on the shelf needs dusting." },
+      { "text": "Ten kilometres are a long distance to walk." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": " Which of the following sentences is correct?",
+    "options": [
+      { "text": "Neither the manager nor the employees was aware of the policy change." },
+      { "text": "The committee, along with its advisors, have reached a decision." },
+      { "text": "Each of the applicants has submitted their documents on time." },
+      { "text": "The series of lectures on modern art were highly informative." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    },
+    {
+      "heading": "Simple Present and Present Continuous Tense",
+      "questions": [
+  {
+    "questionNo": 26,
+    "question": " Why is the following sentence in the Present Continuous Tense? <br>The engineers are testing the prototype under extreme conditions.",
+    "options": [
+      { "text": "It shows an action that happened in the past." },
+      { "text": "It uses “are” and a base verb to show repeated action." },
+      { "text": "It uses “are” and a verb ending in -ing to show an action happening right now." },
+      { "text": "It describes a general truth about engineers." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 27,
+    "question": " Choose the correct verb form to complete the sentence using the Present Continuous Tense:<br> The marketing team __________ a campaign to promote the new product line.",
+    "options": [
+      { "text": "are launch" },
+      { "text": "is launched" },
+      { "text": "are launching" },
+      { "text": "launches" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 28,
+    "question": " Which of the following sentences demonstrates correct use of the Simple Present Tense?",
+    "options": [
+      { "text": "The manager reviews monthly performance reports carefully." },
+      { "text": "The staff is preparing the meeting agenda right now." },
+      { "text": "We were finalising the annual budget yesterday." },
+      { "text": "The interns are collecting survey responses at the moment." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 29,
+    "question": " Which sentence is correctly written in the Present Continuous Tense to convey an action in progress?",
+    "options": [
+      { "text": "The committee approves new policies each year." },
+      { "text": "The researcher is analysing the data for inconsistencies." },
+      { "text": "The students complete their projects before the deadline." },
+      { "text": "The editor checks every article for factual accuracy." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 30,
+    "question": " Why is the following sentence in the simple present tense?<br> The library opens at 8 a.m. every weekday.",
+    "options": [
+      { "text": "It describes an action happening right now at this moment." },
+      { "text": "It expresses a scheduled fact or routine that occurs regularly." },
+      { "text": "It contains a stative verb that cannot be used in continuous form." },
+      { "text": "It shows a temporary situation that will end soon." }
+    ],
+    "answer": 1
+  }
+]
+
+
+    },
+    {
+      "heading": "Present Perfect and Present Perfect Continuous Tense",
+      "questions": [
+  {
+    "questionNo": 31,
+    "question": " Which of the following sentences is in the Present Perfect Continuous Tense?",
+    "options": [
+      { "text": "We have finished the report on renewable energy." },
+      { "text": "They have been developing a new app since March." },
+      { "text": "She has submitted her final essay." },
+      { "text": "I have visited that museum three times this year." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 32,
+    "question": " Why is the following sentence in the Present Perfect Continuous Tense?<br> I have been practising the piano every day this month.",
+    "options": [
+      { "text": "It states a completed event with no ongoing relevance." },
+      { "text": "It focuses on how many times the action occurred." },
+      { "text": "It emphasises the duration and continuity of the action from the past to now." },
+      { "text": "It describes a permanent fact about piano playing." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 33,
+    "question": " Choose the correct verb form to complete the sentence in the Present Perfect Tense:<br> She __________ several policy proposals in the last two years.",
+    "options": [
+      { "text": "has been drafting" },
+      { "text": "has drafted" },
+      { "text": "is drafting" },
+      { "text": "drafted" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 34,
+    "question": " Choose the correct verb form to complete the sentence in the Present Perfect Continuous Tense:<br> The volunteers __________ supplies to the flood-affected region all week.",
+    "options": [
+      { "text": "have been delivering" },
+      { "text": "have delivered" },
+      { "text": "delivered" },
+      { "text": "are delivering" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 35,
+    "question": " Which sentence correctly uses the Present Perfect Continuous Tense?",
+    "options": [
+      { "text": "The committee had been approving all proposals submitted this week." },
+      { "text": "I have been reading this novel since last Friday." },
+      { "text": "They have completed the entire project ahead of schedule." },
+      { "text": "She has written five articles for the magazine." }
+    ],
+    "answer": 1
+  }
+]
+
+
+    },
+    {
+      "heading": "Article Writing",
+      "questions": [
+        {
+          "questionNo": 1,
+          "button_text": "👉 Writing Activity 👈",
+          "title":"Writing",
+          "question": "Write an article on the following topic:<br><b>Topic: Going to bed early is much more productive</b><br><br>Here are a few ideas you can consider to include in the article (there is no need to include everything, just think of it as a guide):<ul><li>I feel more energetic in the morning when I sleep early</li><li>My mom always says, \"Early to bed, early to rise\"</li><li>Less tired during school</li><li>Sleep is important for health</li><li>Better grades when well-rested</li><li>Less stress</li><li>Better mood throughout the day</li><li>Science says teens need more sleep</li><li>Better memory and concentration</li></ul><p>Now, start writing the article, while keeping in mind that you should use:</p><ol><li>A suitable title/heading</li><li>A byline</li><li>Introduction paragraph<ul><li>Use a catchy hook</li></ul></li><li>Use two paragraphs for the main body <ul><li>Use a topic sentence for each paragraph</li><li>Use one paragraph to tackle one idea only</li></ul></li><li>Finally, conclude the article properly.<ul><li>Restate the main idea</li><li>Summarise the points made in the body paragraphs</li><li>End with a call to action and a memorable closing statement</li></ul></li></ol><p><b>Word Limit:</b></p><ul><li>Introduction: 60-70</li><li>Body 1: 100-110</li><li>Body 2: 100-110</li><li>Conclusion 50-60</li></ul><p>Total - 310–350</p>"
+         
+        }
+      ]
+    }
+  ]
+}
